@@ -1,7 +1,7 @@
 {
   "qq_number": "3167913024",
   "group_number": "863761455",
-  "updated_at": "2026-12-02T10:35:01+00:00",
+  "updated_at": "2026-12-02T10:35:09+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -669,6 +669,13 @@
       "thumb": "盲漂小海豹草莓.bds_py_26_light_thumb.png",
       "full": "盲漂小海豹草莓.bds_py_26_light_thumb.png",
       "file_id": "8dff14db06ecbe6b1adf2a90dee4bdd6"
+    },
+    {
+      "name": "盲·小海豹草莓",
+      "file": "盲小海豹草莓.bds",
+      "thumb": "盲小海豹草莓.bds_py_26_light_thumb.png",
+      "full": "盲小海豹草莓.bds_py_26_light_thumb.png",
+      "file_id": "6e4d1b14e87ce9d08eafbea7bd6868d6"
     }
   ]
 }
